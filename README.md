@@ -16,7 +16,4 @@ Proyecto del 3er parcial desarrollado en Google Colab utilizando **Transfer Lear
 | Exactitud en validación (`val_accuracy`) | **100.0%** |
 | Exactitud en 15 fotos nuevas inéditas | **100.0% (15/15)** |
 
-## Prompt Utilizado
-> Ayúdame a implementar, entrenar y evaluar un modelo de clasificación de imágenes en Google Colab utilizando Transfer Learning con MobileNetV2 en TensorFlow/Keras para distinguir 3 clases personalizadas (casco, goggles y mp4_5b) a partir de un dataset propio de 90 fotografías (dividido en 80% entrenamiento y 20% validación), generando la curva de exactitud, la matriz de confusión y la validación con 15 imágenes nuevas fuera del dataset.
 
-![Matriz de Confusión](matriz_confusion.png)
